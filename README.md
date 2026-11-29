@@ -137,13 +137,13 @@ Findings from the ten SQL questions (2023–2025, margins are revenue-weighted).
 
 Cards for Total Orders, Net Revenue, Total Profit, Profit Margin % and YoY Revenue Growth %. Charts: monthly revenue and profit line, category-wise revenue contribution, top 10 countries by revenue, revenue vs profit by region, and a quarterly revenue table by year. Filters: Year, Region, Product_Category and Country slicers (inside the slicer panel).
 
-![Dashboard Page 1](images/dashboard_page1.png)
+![Dashboard Page 1](fmcg.png)
 
 **Page 2: Profitability & Business Drivers Analysis**
 
 Cards for Average Discount %, Profit Margin %, Average Selling Price, Profit-to-Marketing Spend and Total Marketing Spend. Charts: profit and margin by discount band, category-wise profit margin, brand-wise revenue vs profit (top 10), promotion-wise profitability and top 10 products by profit. Filters: Brand, Promotion_Type, Discount_Band_Label and Product_Category slicers (inside the slicer panel).
 
-![Dashboard Page 2](images/dashboard_page2.png)
+![Dashboard Page 2](profibilty.png)
 
 ### 🎛️ Interactive Slicer Panel (Bookmarks)
 
