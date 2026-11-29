@@ -138,7 +138,7 @@ Findings from the ten SQL questions (2023–2025, margins are revenue-weighted).
 Cards for Total Orders, Net Revenue, Total Profit, Profit Margin % and YoY Revenue Growth %. Charts: monthly revenue and profit line, category-wise revenue contribution, top 10 countries by revenue, revenue vs profit by region, and a quarterly revenue table by year. Filters: Year, Region, Product_Category and Country slicers (inside the slicer panel).
 
 
-![Dashboard Page 1](executive.png)
+![Dashboard Page 1](excutive.png)
 
 ![Dashboard Page 1](fmcg.png)
 
